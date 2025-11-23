@@ -6,10 +6,10 @@ public class Employee {
 
     private String lastName;
     private String firstName;
-    private int department;
+    private Integer department;
     private double salary;
 
-    public Employee(String firstName, String lastName, int department, double salary) {
+    public Employee(String firstName, String lastName, Integer department, double salary) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.department = department;
@@ -41,7 +41,7 @@ public class Employee {
         this.salary = salary;
     }
 
-    public int getDepartment() {
+    public Integer getDepartment() {
         return department;
     }
 

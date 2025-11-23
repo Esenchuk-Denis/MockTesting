@@ -8,11 +8,13 @@ import java.util.Map;
 
 @Service
 public interface DepartmentService {
-    public Employee findEmployeeWithMaxSalary(int departmentId);
+    Employee findEmployeeWithMaxSalary(Integer departmentId);
 
-    public Employee findEmployeeWithMinSalary(int departmentId);
+    Employee findEmployeeWithMinSalary(Integer departmentId);
 
-    public List<Employee> getAllEmployeesInDepartment(int departmentId);
+    List<Employee> getAllEmployeesInDepartment(Integer departmentId);
 
-    public Map<Integer, List<Employee>> getAllEmployeesByDepartment();
+    Map<Integer, List<Employee>> getAllEmployeesByDepartment();
+
+    Double getEmployeeWithSumSalaryInDepartment(Integer departmentId);
 }
